@@ -1,0 +1,9 @@
+langgraph>=1.0
+langchain-core>=1.0
+langchain-groq>=1.0
+pydantic>=2.7
+python-dotenv>=1.0
+streamlit>=1.40
+google-api-python-client>=2.130
+google-auth-oauthlib>=1.2
+pytest>=8.0
