@@ -23,7 +23,9 @@ def _check_emails(values: list[str]) -> list[str]:
 
 class ReadSheetArgs(BaseModel):
     """Read rows from a Google Sheet. Returns the cell values as a table."""
-    spreadsheet_id: str = Field(..., description="ID of the spreadsheet (from its URL)")
+    spreadsheet_id: str = Field(
+        ..., description="Spreadsheet ID from its URL. If the user names a sheet "
+                         "(e.g. 'team-tasks'), pass that name exactly as the ID.")
     range: str = Field("Sheet1!A1:Z100", description="A1 range, e.g. 'Sheet1!A1:E50'")
 
 class ListEventsArgs(BaseModel):
